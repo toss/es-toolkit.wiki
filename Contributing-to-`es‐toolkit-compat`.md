@@ -1,3 +1,5 @@
+[한국어](https://github.com/toss/es-toolkit/wiki/es%E2%80%90toolkit-compat에-기여하기) | [简体中文](https://github.com/toss/es-toolkit/wiki/对-es%E2%80%90toolkit-compat-的贡献) | [日本語](https://github.com/toss/es-toolkit/wiki/es%E2%80%90toolkit-compat-への貢献)
+
 Thanks for your interest in contributing to our library!
 
 We're building a [compatibility layer](https://es-toolkit.slash.page/compatibility.html) called `es-toolkit/compat` that works exactly like `lodash`, making migration easier. Here's how you can help:
